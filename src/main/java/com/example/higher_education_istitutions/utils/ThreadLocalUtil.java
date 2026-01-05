@@ -1,4 +1,4 @@
-package com.itheima.bigeventadmin.utils;
+package com.example.higher_education_istitutions.utils;
 
 import java.util.HashMap;
 import java.util.Map;

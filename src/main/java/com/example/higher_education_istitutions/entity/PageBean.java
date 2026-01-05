@@ -1,4 +1,4 @@
-package com.itheima.pojo;
+package com.example.higher_education_istitutions.entity;
 
 import lombok.AllArgsConstructor;
 import lombok.Data;

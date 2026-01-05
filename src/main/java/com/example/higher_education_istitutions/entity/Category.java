@@ -1,4 +1,4 @@
-package com;
+package com.example.higher_education_istitutions.entity;
 
 import java.time.LocalDateTime;
 

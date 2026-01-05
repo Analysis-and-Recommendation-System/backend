@@ -1,4 +1,4 @@
-package com.itheima.bigeventadmin.utils;
+package com.example.higher_education_istitutions.utils;
 
 import com.auth0.jwt.JWT;
 import com.auth0.jwt.algorithms.Algorithm;
@@ -9,7 +9,7 @@ import java.util.Map;
 public class JwtUtil {
 
     private static final String KEY = "itheima";
-	
+
 	//接收业务数据,生成token并返回
     public static String genToken(Map<String, Object> claims) {
         return JWT.create()
