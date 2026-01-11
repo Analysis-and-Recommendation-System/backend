@@ -20,8 +20,8 @@ spring:
       type: com.zaxxer.hikari.HikariDataSource
       driver-class-name: com.mysql.cj.jdbc.Driver
       jdbc-url: jdbc:mysql://localhost:3306/big_event_1?useUnicode=true&characterEncoding=UTF-8&useSSL=false&serverTimezone=Asia/Shanghai&allowPublicKeyRetrieval=true
-      username: dev
-      password: Dev@david
+      username: root
+      password: Exusiai1224
       hikari:
         maximum-pool-size: 10
         minimum-idle: 5
@@ -32,8 +32,8 @@ spring:
       type: com.zaxxer.hikari.HikariDataSource
       driver-class-name: com.mysql.cj.jdbc.Driver
       jdbc-url: jdbc:mysql://localhost:3306/highschool?useUnicode=true&characterEncoding=UTF-8&useSSL=false&serverTimezone=Asia/Shanghai&allowPublicKeyRetrieval=true
-      username: dev
-      password: Dev@david
+      username: root
+      password: Exusiai1224
       hikari:
         maximum-pool-size: 10
         minimum-idle: 5
